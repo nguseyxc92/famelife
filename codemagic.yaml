@@ -6,6 +6,8 @@ workflows:
     environment:
       java: 21
     scripts:
+      - name: Generate debug keystore
+        script: keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
       - name: Generate Gradle 9.3.1 Wrapper
         script: gradle wrapper --gradle-version=9.3.1
       - name: Build Debug APK
