@@ -4,9 +4,11 @@ workflows:
     max_build_duration: 30
     instance_type: mac_mini_m2
     environment:
-      java: 17
+      java: 21
     scripts:
+      - name: Generate Gradle 9.3.1 Wrapper
+        script: gradle wrapper --gradle-version=9.3.1
       - name: Build Debug APK
-        script: gradle :app:assembleDebug
+        script: ./gradlew :app:assembleDebug
     artifacts:
       - app/build/outputs/**/*.apk
