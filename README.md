@@ -4,6 +4,8 @@
 
 FameLife is a native Android (Kotlin + Jetpack Compose) livestream and fame simulator where creators experience speaking to a responsive, context-aware virtual audience across four distinct platform-inspired modes—without broadcasting to real platforms, real viewers, or real-money economies.
 
+**Live App:** https://appetize.io/app/b_vp6x3pwki573s2nimmf2reqnqq
+
 ## About Tebib Labs
 
 Tebib Labs is an independent technology and software development company focused on computational engineering, scientific software and interactive digital experiences. We build innovative, intelligent and user-focused applications that connect engineering, technology and creativity.
